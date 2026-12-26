@@ -28,7 +28,7 @@
 | **DERA Company** (`کمپانی درا`) | Parent software holding & multi-vertical operating backbone | Centralized ERP (`DERA Core` · `Sentinel Gate` · `Nexus Ledger`), multi-tenant isolation | [Case Study](https://amirhosseinshirmohammadi.ir/projects/dera-company) |
 | **DERA Gold** (`درا گلد`) | Minimal 18K fine jewelry & flexible digital bullion commerce | Live market pricing telemetry, dual physical/digital funnel | [Live Platform](https://deragold.ir/fa) · [Thesis](https://amirhosseinshirmohammadi.ir/projects/dera-gold) |
 | **InsDERAgram** (`اینسدراگرام`) | Autonomous AI Instagram Business growth engine (`6+ mo R&D`) | Rate-safe schedulers, competitor/hook intelligence, 24/7 DM & Reels pipeline | [Case Study](https://amirhosseinshirmohammadi.ir/projects/insderagram) |
-| **ResDERAn** (`رسدران`) | Hospitality OS & 30-second free QR menu studio | Product-led SaaS expanding into 12 modules (KDS, BOM/COGS, shift ledger) | [Case Study](https://amirhosseinshirmohammadi.ir/projects/resderan) |
+| **ResDERAn** (`رسدران`) | Hospitality OS & 30-second free QR menu studio | Product-led SaaS expanding into 12 modules (KDS, BOM/COGS, shift ledger) | [Live Platform](https://resderan.ir) · [Thesis](https://amirhosseinshirmohammadi.ir/projects/resderan) |
 | **CIVA** (`سیوا`) | Pre-AI distributed studio (`Tabriz · Tehran · Mashhad · Kermanshah`) | Cross-border delivery, binary reverse engineering & legacy modern rewrites | [Case Study](https://amirhosseinshirmohammadi.ir/projects/civa) |
 
 ---
