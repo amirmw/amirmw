@@ -46,6 +46,7 @@ Software Architect, Venture Founder, Reverse Engineer, and Network Security Prac
 - [**`netguard-audit`**](https://github.com/amirmw/netguard-audit) — Zero-dependency Python CLI auditing TLS protocols, certificate expiry, HTTP security headers, and accidental sensitive-file exposure (`0–100` posture scoring + CI tests).
 - [**`hardened-nginx-spa`**](https://github.com/amirmw/hardened-nginx-spa) — Production security-hardened Nginx + Certbot templates for React/Vite SPAs and Next.js reverse proxies, validated against `nginx:alpine` in CI.
 - [**`reverse-engineering-playbook`**](https://github.com/amirmw/reverse-engineering-playbook) — Structured methodology and Python golden-parity test harness for safely decompiling legacy applications and rewriting them cleanly in modern languages.
+- [**`pentest-hardening-checklist`**](https://github.com/amirmw/pentest-hardening-checklist) — Pre-launch network security, OWASP HTTP hardening, and multi-tenant penetration testing checklist.
 
 ---
 
