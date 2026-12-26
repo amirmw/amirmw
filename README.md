@@ -15,9 +15,9 @@
 
 ### Architectural Mindset
 
-Software Architect, Venture Founder, Reverse Engineer, and Network Security Practitioner with **10+ years** of hands-on engineering across mobile, full-stack web, Windows enterprise systems, and low-level security analysis.
+**Amirhossein Shirmohammadi (امیرحسین شیرمحمدی)** — Software Architect, Venture Founder, Reverse Engineer, and Network Security Practitioner with **10+ years** of hands-on engineering across mobile, full-stack web, Windows enterprise systems, and low-level security analysis.
 
-> **Security & IP Policy:** All commercial source repositories for **DERA Company**, **DERA Gold**, **InsDERAgram**, **ResDERAn**, and client engagements are kept strictly **private** to protect intellectual property and operational security. This profile hosts verified open-source security tools, deployment hardening blueprints, and architectural playbooks.
+> **Security & IP Policy:** All commercial source repositories for **DERA Company (کمپانی درا)**, **DERA Gold (درا گلد)**, **InsDERAgram (اینسدراگرام)**, **ResDERAn (رسدران)**, **CIVA (سیوا)**, and client engagements are kept strictly **private** to protect intellectual property and operational security. This profile hosts verified open-source security tools, deployment hardening blueprints, and architectural playbooks.
 
 ---
 
@@ -25,11 +25,11 @@ Software Architect, Venture Founder, Reverse Engineer, and Network Security Prac
 
 | Venture / Milestone | Domain & Thesis | Architecture & Role | Deep Dive |
 | :--- | :--- | :--- | :--- |
-| **DERA Company** | Parent software holding & multi-vertical operating backbone | Centralized ERP (`DERA Core` · `Sentinel Gate` · `Nexus Ledger`), multi-tenant isolation | [Case Study](https://amirhosseinshirmohammadi.ir/projects/dera-company) |
-| **DERA Gold** | Minimal 18K fine jewelry & flexible digital bullion commerce | Live market pricing telemetry, dual physical/digital funnel | [Live Platform](https://deragold.ir/fa) · [Thesis](https://amirhosseinshirmohammadi.ir/projects/dera-gold) |
-| **InsDERAgram** | Autonomous AI Instagram Business growth engine (`6+ mo R&D`) | Rate-safe schedulers, competitor/hook intelligence, 24/7 DM & Reels pipeline | [Case Study](https://amirhosseinshirmohammadi.ir/projects/insderagram) |
-| **ResDERAn** | Hospitality OS & 30-second free QR menu studio | Product-led SaaS expanding into 12 modules (KDS, BOM/COGS, shift ledger) | [Case Study](https://amirhosseinshirmohammadi.ir/projects/resderan) |
-| **CIVA** | Pre-AI distributed studio (`Tabriz · Tehran · Mashhad · Kermanshah`) | Cross-border delivery, binary reverse engineering & legacy modern rewrites | [Case Study](https://amirhosseinshirmohammadi.ir/projects/civa) |
+| **DERA Company** (`کمپانی درا`) | Parent software holding & multi-vertical operating backbone | Centralized ERP (`DERA Core` · `Sentinel Gate` · `Nexus Ledger`), multi-tenant isolation | [Case Study](https://amirhosseinshirmohammadi.ir/projects/dera-company) |
+| **DERA Gold** (`درا گلد`) | Minimal 18K fine jewelry & flexible digital bullion commerce | Live market pricing telemetry, dual physical/digital funnel | [Live Platform](https://deragold.ir/fa) · [Thesis](https://amirhosseinshirmohammadi.ir/projects/dera-gold) |
+| **InsDERAgram** (`اینسدراگرام`) | Autonomous AI Instagram Business growth engine (`6+ mo R&D`) | Rate-safe schedulers, competitor/hook intelligence, 24/7 DM & Reels pipeline | [Case Study](https://amirhosseinshirmohammadi.ir/projects/insderagram) |
+| **ResDERAn** (`رسدران`) | Hospitality OS & 30-second free QR menu studio | Product-led SaaS expanding into 12 modules (KDS, BOM/COGS, shift ledger) | [Case Study](https://amirhosseinshirmohammadi.ir/projects/resderan) |
+| **CIVA** (`سیوا`) | Pre-AI distributed studio (`Tabriz · Tehran · Mashhad · Kermanshah`) | Cross-border delivery, binary reverse engineering & legacy modern rewrites | [Case Study](https://amirhosseinshirmohammadi.ir/projects/civa) |
 
 ---
 
