@@ -41,10 +41,16 @@
 
 ---
 
-### Featured Open-Source Utilities & Playbooks
+### Open-Source Offline AI, Agent Skills & Security Tooling
 
+#### Offline AI & Multi-Agent Skills
+- [**`offline-ai-doctor`**](https://github.com/amirmw/offline-ai-doctor) — Zero-dependency Python CLI inspecting local GPUs/RAM, budgeting GGUF VRAM + KV-cache across `Q4_K_M`–`FP16`, generating tuned Ollama `Modelfile`s, and auditing local AI ports (`Ollama`, `LM Studio`, `vLLM`, `ComfyUI`) for accidental `0.0.0.0` exposure (`v1.0.0`).
+- [**`pro-agent-skills`**](https://github.com/amirmw/pro-agent-skills) — 12 original, production-tested `SKILL.md` engineering packs + cross-IDE installer CLI (`Antigravity`, `Claude Code`, `Codex CLI`, `Cursor`) spanning Offline AI, AppSec, multi-tenant VPS ops, clean-room reverse engineering, and RTL/BiDi safety (`v1.0.0`).
+- [**`bidi-guard`**](https://github.com/amirmw/bidi-guard) — Zero-dependency Persian/Arabic RTL BiDi Markdown linter, Unicode directional isolate fixer, and TypeScript helper (`js/bidiGuard.ts`) preventing scrambled prose in LTR chat/Markdown UIs (`v1.0.0`).
+
+#### Security, Infrastructure & Reverse Engineering
 - [**`agent-security-guardrails`**](https://github.com/amirmw/agent-security-guardrails) — Drop-in security guardrails for AI coding agents + zero-dependency static scanner catching XSS, leaked secrets, and unsafe eval before production (`CI Passing`).
-- [**`netguard-audit`**](https://github.com/amirmw/netguard-audit) — Zero-dependency Python CLI auditing TLS protocols, certificate expiry, HTTP security headers, and accidental sensitive-file exposure (`0–100` posture scoring + `v1.0.0` release).
+- [**`netguard-audit`**](https://github.com/amirmw/netguard-audit) — Zero-dependency Python CLI auditing TLS protocols, certificate expiry, HTTP security headers, and accidental sensitive-file exposure (`0–100` posture scoring + `v1.0.0`).
 - [**`hardened-nginx-spa`**](https://github.com/amirmw/hardened-nginx-spa) — Production security-hardened Nginx + Certbot templates for React/Vite SPAs and Next.js reverse proxies, validated against `nginx:alpine` in CI.
 - [**`reverse-engineering-playbook`**](https://github.com/amirmw/reverse-engineering-playbook) — Structured methodology and Python golden-parity test harness for safely decompiling legacy applications and rewriting them cleanly in modern languages.
 - [**`pentest-hardening-checklist`**](https://github.com/amirmw/pentest-hardening-checklist) — Pre-launch network security, OWASP HTTP hardening, and multi-tenant penetration testing checklist.
